@@ -1,0 +1,11 @@
+langchain==0.1.15
+langchain-community==0.0.38
+langchain-openai==0.1.7
+langchain-together
+transformers==4.39.3
+sentence-transformers
+accelerate
+faiss-cpu
+numpy<2
+streamlit==1.33.0
+einops

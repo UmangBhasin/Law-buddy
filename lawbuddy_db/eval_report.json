@@ -1,0 +1,429 @@
+{
+  "total_queries": 42,
+  "total_curated_documents": 4433,
+  "domain_accuracy": 100.0,
+  "category_accuracy": 100.0,
+  "top5_retrieval_accuracy": 97.62,
+  "details": [
+    {
+      "query": "What is the punishment for murder under Section 302 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against Human Body, Women & Children",
+      "predicted_category": "Offences Against Human Body, Women & Children",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain culpable homicide not amounting to murder under Section 299 and 300 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against Human Body, Women & Children",
+      "predicted_category": "Offences Against Human Body, Women & Children",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What constitutes theft under Section 378 of the Indian Penal Code?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Define cheating and dishonestly inducing delivery of property under Section 415 and 420.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is criminal breach of trust under Section 405 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain common intention under Section 34 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Criminal Principles, Punishments & Exceptions",
+      "predicted_category": "Criminal Principles, Punishments & Exceptions",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is the defence of unsoundness of mind or insanity under Section 84 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Criminal Principles, Punishments & Exceptions",
+      "predicted_category": "Criminal Principles, Punishments & Exceptions",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain the right of private defence of body and property under Sections 96 to 100.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Criminal Principles, Punishments & Exceptions",
+      "predicted_category": "Criminal Principles, Punishments & Exceptions",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is criminal conspiracy under Section 120A and 120B IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Criminal Principles, Punishments & Exceptions",
+      "predicted_category": "Criminal Principles, Punishments & Exceptions",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Define unlawful assembly under Section 141 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against State, Public Order & Justice",
+      "predicted_category": "Offences Against State, Public Order & Justice",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is giving false evidence or perjury under Section 191 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against State, Public Order & Justice",
+      "predicted_category": "Offences Against State, Public Order & Justice",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain rash driving or riding on a public way under Section 279 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against State, Public Order & Justice",
+      "predicted_category": "Offences Against State, Public Order & Justice",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is kidnapping from lawful guardianship under Section 361 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against Human Body, Women & Children",
+      "predicted_category": "Offences Against Human Body, Women & Children",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain robbery and dacoity under Sections 390 and 391 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What constitutes forgery under Section 463 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Define defamation and its exceptions under Section 499 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is criminal intimidation under Section 503 IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Property, Documents, Defamation & Intimidation",
+      "predicted_category": "Property, Documents, Defamation & Intimidation",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is cruelty by husband or relatives under Section 498A IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against Human Body, Women & Children",
+      "predicted_category": "Offences Against Human Body, Women & Children",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain attempt to murder under Section 307 IPC.",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against Human Body, Women & Children",
+      "predicted_category": "Offences Against Human Body, Women & Children",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is dowry death under Section 304B IPC?",
+      "expected_domain": "Indian Penal Code",
+      "predicted_domain": "Indian Penal Code",
+      "expected_category": "Offences Against Human Body, Women & Children",
+      "predicted_category": "Offences Against Human Body, Women & Children",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain equality before law under Article 14 of the Constitution of India.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union, Citizenship & Fundamental Rights",
+      "predicted_category": "Union, Citizenship & Fundamental Rights",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What freedoms are guaranteed under Article 19 of the Indian Constitution?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union, Citizenship & Fundamental Rights",
+      "predicted_category": "Union, Citizenship & Fundamental Rights",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain protection of life and personal liberty under Article 21.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union, Citizenship & Fundamental Rights",
+      "predicted_category": "Union, Citizenship & Fundamental Rights",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is Article 21A right to education?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union, Citizenship & Fundamental Rights",
+      "predicted_category": "Union, Citizenship & Fundamental Rights",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain constitutional remedies and writs under Article 32.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union, Citizenship & Fundamental Rights",
+      "predicted_category": "Union, Citizenship & Fundamental Rights",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": false
+    },
+    {
+      "query": "What is double jeopardy and protection against self-incrimination under Article 20?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union, Citizenship & Fundamental Rights",
+      "predicted_category": "Union, Citizenship & Fundamental Rights",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is Uniform Civil Code under Article 44 of the Directive Principles?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Directive Principles & Fundamental Duties",
+      "predicted_category": "Directive Principles & Fundamental Duties",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "List the Fundamental Duties of citizens under Article 51A.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Directive Principles & Fundamental Duties",
+      "predicted_category": "Directive Principles & Fundamental Duties",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain the separation of judiciary from executive under Article 50.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Directive Principles & Fundamental Duties",
+      "predicted_category": "Directive Principles & Fundamental Duties",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is the President's power to grant pardons under Article 72?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union Executive, Parliament & Judiciary",
+      "predicted_category": "Union Executive, Parliament & Judiciary",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain the power of the President to promulgate Ordinances under Article 123.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union Executive, Parliament & Judiciary",
+      "predicted_category": "Union Executive, Parliament & Judiciary",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is Special Leave to Appeal by the Supreme Court under Article 136?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Union Executive, Parliament & Judiciary",
+      "predicted_category": "Union Executive, Parliament & Judiciary",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain the power of High Courts to issue writs under Article 226.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "State Government, High Courts & Local Bodies",
+      "predicted_category": "State Government, High Courts & Local Bodies",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is the Governor's power to promulgate ordinances under Article 213?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "State Government, High Courts & Local Bodies",
+      "predicted_category": "State Government, High Courts & Local Bodies",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain the distribution of legislative powers and Seventh Schedule under Article 246.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Federal Relations, Finance, Services & Elections",
+      "predicted_category": "Federal Relations, Finance, Services & Elections",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is the role of the Finance Commission under Article 280?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Federal Relations, Finance, Services & Elections",
+      "predicted_category": "Federal Relations, Finance, Services & Elections",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain the Election Commission of India under Article 324.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Federal Relations, Finance, Services & Elections",
+      "predicted_category": "Federal Relations, Finance, Services & Elections",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What protection is given to civil servants under Article 311?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Federal Relations, Finance, Services & Elections",
+      "predicted_category": "Federal Relations, Finance, Services & Elections",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "Explain Proclamation of National Emergency under Article 352.",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Emergency, Amendments & Constitutional Schedules",
+      "predicted_category": "Emergency, Amendments & Constitutional Schedules",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is President's Rule in States under Article 356?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Emergency, Amendments & Constitutional Schedules",
+      "predicted_category": "Emergency, Amendments & Constitutional Schedules",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "How is the Constitution of India amended under Article 368?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Emergency, Amendments & Constitutional Schedules",
+      "predicted_category": "Emergency, Amendments & Constitutional Schedules",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    },
+    {
+      "query": "What is the right to property under Article 300A?",
+      "expected_domain": "Constitutional Law",
+      "predicted_domain": "Constitutional Law",
+      "expected_category": "Federal Relations, Finance, Services & Elections",
+      "predicted_category": "Federal Relations, Finance, Services & Elections",
+      "domain_ok": true,
+      "category_ok": true,
+      "retrieval_ok": true
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "total_documents": 4433,
+  "domains": {
+    "Indian Penal Code": 3580,
+    "Constitutional Law": 853
+  },
+  "acts": {
+    "IPC (1860)": 3122,
+    "Constitution of India": 853,
+    "BNS / IPC (2023)": 458
+  },
+  "categories": {
+    "Criminal Principles, Punishments & Exceptions": 934,
+    "Offences Against State, Public Order & Justice": 978,
+    "Offences Against Human Body, Women & Children": 935,
+    "Property, Documents, Defamation & Intimidation": 733,
+    "Union, Citizenship & Fundamental Rights": 56,
+    "Directive Principles & Fundamental Duties": 20,
+    "Union Executive, Parliament & Judiciary": 130,
+    "State Government, High Courts & Local Bodies": 181,
+    "Federal Relations, Finance, Services & Elections": 169,
+    "Emergency, Amendments & Constitutional Schedules": 297
+  },
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2"
+}

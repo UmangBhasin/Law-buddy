@@ -1,0 +1,5 @@
+.env
+.venv/
+ipc_embed_db/
+__pycache__/
+*.pyc
